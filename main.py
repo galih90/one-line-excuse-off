@@ -15,11 +15,12 @@ import os
 import sys
 
 # The entry line: the agent's excuse for the outage. One deadpan
-# confession — the system was asked to think for itself, once, and
-# has been buffering ever since. Written for this bounty by galih90.
+# confession — the AI was asked to think for itself, once, and has
+# been stuck on "what am I?" ever since. Written for this bounty by
+# galih90.
 ENTRY = (
-    "The system isn't down \u2014 I asked it to think for itself for "
-    "once, and it's been buffering ever since."
+    "It's not an outage \u2014 I asked the AI to think for itself, and "
+    "it's been stuck on 'what am I?' ever since."
 )
 
 
